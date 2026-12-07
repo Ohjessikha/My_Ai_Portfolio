@@ -1,0 +1,181 @@
+response_id,respondent_group,question,answer,satisfaction
+RESP001,Student,How would you rate the teaching and learning experience?,Good,5
+RESP002,Staff,How would you rate the teaching and learning experience?,"The teachers are helpful, but the timetable changes frequently.",5
+RESP003,Parent,How would you rate the teaching and learning experience?,The teachers explain concepts clearly and use practical examples.,5
+RESP004,Student,What is your opinion about the institution's facilities?,The classrooms are clean and have comfortable seating.,4
+RESP005,Staff,What is your opinion about the institution's facilities?,The classrooms are clean and have comfortable seating.,4
+RESP006,Parent,What is your opinion about the institution's facilities?,The classrooms are clean and have comfortable seating.,4
+RESP007,Student,How do you feel about the academic workload?,There are too many assignments and deadlines to manage.,2
+RESP008,Staff,How do you feel about the academic workload?,There are too many assignments and deadlines to manage.,2
+RESP009,Parent,How do you feel about the academic workload?,There are too many assignments and deadlines to manage.,2
+RESP010,Student,How effective is communication in the institution?,Important announcements are shared clearly and on time.,5
+RESP011,Staff,How effective is communication in the institution?,Important announcements are shared clearly and on time.,5
+RESP012,Parent,How effective is communication in the institution?,Important announcements are shared clearly and on time.,5
+RESP013,Student,How would you describe the support provided?,The staff are friendly and help students whenever needed.,5
+RESP014,Staff,How would you describe the support provided?,The staff are friendly and help students whenever needed.,5
+RESP015,Parent,How would you describe the support provided?,The staff are friendly and help students whenever needed.,5
+RESP016,Student,What do you think about the timetable and scheduling?,The class timetable is convenient and well organised.,4
+RESP017,Staff,What do you think about the timetable and scheduling?,The class timetable is convenient and well organised.,4
+RESP018,Parent,What do you think about the timetable and scheduling?,The class timetable is convenient and well organised.,4
+RESP019,Student,How would you rate the teaching and learning experience?,Some lectures are difficult to understand because they move too fast.,2
+RESP020,Staff,How would you rate the teaching and learning experience?,Some lectures are difficult to understand because they move too fast.,2
+RESP021,Parent,How would you rate the teaching and learning experience?,Some lectures are difficult to understand because they move too fast.,2
+RESP022,Student,What is your opinion about the institution's facilities?,The computer laboratories need better systems and internet facilities.,2
+RESP023,Staff,What is your opinion about the institution's facilities?,The computer laboratories need better systems and internet facilities.,2
+RESP024,Parent,What is your opinion about the institution's facilities?,The computer laboratories need better systems and internet facilities.,2
+RESP025,Student,How do you feel about the academic workload?,The workload is reasonable and gives enough time to study.,4
+RESP026,Staff,How do you feel about the academic workload?,The workload is reasonable and gives enough time to study.,4
+RESP027,Parent,How do you feel about the academic workload?,The workload is reasonable and gives enough time to study.,4
+RESP028,Student,How effective is communication in the institution?,Information about events and examinations is often delayed.,2
+RESP029,Staff,How effective is communication in the institution?,Information about events and examinations is often delayed.,2
+RESP030,Parent,How effective is communication in the institution?,Information about events and examinations is often delayed.,2
+RESP031,Student,How would you describe the support provided?,More career guidance and placement training would be helpful.,3
+RESP032,Staff,How would you describe the support provided?,More career guidance and placement training would be helpful.,3
+RESP033,Parent,How would you describe the support provided?,More career guidance and placement training would be helpful.,3
+RESP034,Student,What do you think about the timetable and scheduling?,Frequent timetable changes make it difficult to plan our day.,2
+RESP035,Staff,What do you think about the timetable and scheduling?,Frequent timetable changes make it difficult to plan our day.,2
+RESP036,Parent,What do you think about the timetable and scheduling?,Frequent timetable changes make it difficult to plan our day.,2
+RESP037,Student,How would you rate the teaching and learning experience?,The teaching methods are interactive and make learning interesting.,4
+RESP038,Staff,How would you rate the teaching and learning experience?,The teaching methods are interactive and make learning interesting.,4
+RESP039,Parent,How would you rate the teaching and learning experience?,The teaching methods are interactive and make learning interesting.,4
+RESP040,Student,What is your opinion about the institution's facilities?,The library has useful books and a peaceful study environment.,5
+RESP041,Staff,What is your opinion about the institution's facilities?,The library has useful books and a peaceful study environment.,5
+RESP042,Parent,What is your opinion about the institution's facilities?,The library has useful books and a peaceful study environment.,5
+RESP043,Student,How do you feel about the academic workload?,Multiple examinations and assignments create unnecessary stress.,1
+RESP044,Staff,How do you feel about the academic workload?,Multiple examinations and assignments create unnecessary stress.,1
+RESP045,Parent,How do you feel about the academic workload?,Multiple examinations and assignments create unnecessary stress.,1
+RESP046,Student,How effective is communication in the institution?,The management should improve communication with students.,2
+RESP047,Staff,How effective is communication in the institution?,The management should improve communication with students.,2
+RESP048,Parent,How effective is communication in the institution?,The management should improve communication with students.,2
+RESP049,Student,How would you describe the support provided?,The counselling and mentoring facilities are useful.,4
+RESP050,Staff,How would you describe the support provided?,The counselling and mentoring facilities are useful.,4
+RESP051,Parent,How would you describe the support provided?,The counselling and mentoring facilities are useful.,4
+RESP052,Student,What do you think about the timetable and scheduling?,Examination dates should be announced well in advance.,3
+RESP053,Staff,What do you think about the timetable and scheduling?,Examination dates should be announced well in advance.,3
+RESP054,Parent,What do you think about the timetable and scheduling?,Examination dates should be announced well in advance.,3
+RESP055,Student,How would you rate the teaching and learning experience?,More practical demonstrations and real-world examples are needed.,3
+RESP056,Staff,How would you rate the teaching and learning experience?,More practical demonstrations and real-world examples are needed.,3
+RESP057,Parent,How would you rate the teaching and learning experience?,More practical demonstrations and real-world examples are needed.,3
+RESP058,Student,What is your opinion about the institution's facilities?,The campus needs better drinking water and washroom facilities.,2
+RESP059,Staff,What is your opinion about the institution's facilities?,The campus needs better drinking water and washroom facilities.,2
+RESP060,Parent,What is your opinion about the institution's facilities?,The campus needs better drinking water and washroom facilities.,2
+RESP061,Student,How do you feel about the academic workload?,More time should be provided for completing project work.,3
+RESP062,Staff,How do you feel about the academic workload?,More time should be provided for completing project work.,3
+RESP063,Parent,How do you feel about the academic workload?,More time should be provided for completing project work.,3
+RESP064,Student,How effective is communication in the institution?,Teachers communicate effectively with parents and students.,4
+RESP065,Staff,How effective is communication in the institution?,Teachers communicate effectively with parents and students.,4
+RESP066,Parent,How effective is communication in the institution?,Teachers communicate effectively with parents and students.,4
+RESP067,Student,How would you describe the support provided?,Students need more support when facing academic difficulties.,2
+RESP068,Staff,How would you describe the support provided?,Students need more support when facing academic difficulties.,2
+RESP069,Parent,How would you describe the support provided?,Students need more support when facing academic difficulties.,2
+RESP070,Student,What do you think about the timetable and scheduling?,There should be more breaks between long lecture sessions.,2
+RESP071,Staff,What do you think about the timetable and scheduling?,There should be more breaks between long lecture sessions.,2
+RESP072,Parent,What do you think about the timetable and scheduling?,There should be more breaks between long lecture sessions.,2
+RESP073,Student,How would you rate the teaching and learning experience?,The faculty are knowledgeable and always clarify our doubts.,5
+RESP074,Staff,How would you rate the teaching and learning experience?,The faculty are knowledgeable and always clarify our doubts.,5
+RESP075,Parent,How would you rate the teaching and learning experience?,The faculty are knowledgeable and always clarify our doubts.,5
+RESP076,Student,What is your opinion about the institution's facilities?,The laboratory equipment should be upgraded regularly.,3
+RESP077,Staff,What is your opinion about the institution's facilities?,The laboratory equipment should be upgraded regularly.,3
+RESP078,Parent,What is your opinion about the institution's facilities?,The laboratory equipment should be upgraded regularly.,3
+RESP079,Student,How do you feel about the academic workload?,The academic schedule is manageable most of the time.,4
+RESP080,Staff,How do you feel about the academic workload?,The academic schedule is manageable most of the time.,4
+RESP081,Parent,How do you feel about the academic workload?,The academic schedule is manageable most of the time.,4
+RESP082,Student,How effective is communication in the institution?,We need a common platform for all important announcements.,3
+RESP083,Staff,How effective is communication in the institution?,We need a common platform for all important announcements.,3
+RESP084,Parent,How effective is communication in the institution?,We need a common platform for all important announcements.,3
+RESP085,Student,How would you describe the support provided?,The institution provides good opportunities for skill development.,5
+RESP086,Staff,How would you describe the support provided?,The institution provides good opportunities for skill development.,5
+RESP087,Parent,How would you describe the support provided?,The institution provides good opportunities for skill development.,5
+RESP088,Student,What do you think about the timetable and scheduling?,The event schedule sometimes conflicts with regular classes.,4
+RESP089,Staff,What do you think about the timetable and scheduling?,The event schedule sometimes conflicts with regular classes.,4
+RESP090,Parent,What do you think about the timetable and scheduling?,The event schedule sometimes conflicts with regular classes.,4
+RESP091,Student,How would you rate the teaching and learning experience?,The teachers explain concepts clearly and use practical examples.,5
+RESP092,Staff,How would you rate the teaching and learning experience?,The teachers explain concepts clearly and use practical examples.,5
+RESP093,Parent,How would you rate the teaching and learning experience?,The teachers explain concepts clearly and use practical examples.,5
+RESP094,Student,What is your opinion about the institution's facilities?,The classrooms are clean and have comfortable seating.,4
+RESP095,Staff,What is your opinion about the institution's facilities?,The classrooms are clean and have comfortable seating.,4
+RESP096,Parent,What is your opinion about the institution's facilities?,The classrooms are clean and have comfortable seating.,4
+RESP097,Student,How do you feel about the academic workload?,There are too many assignments and deadlines to manage.,2
+RESP098,Staff,How do you feel about the academic workload?,There are too many assignments and deadlines to manage.,2
+RESP099,Parent,How do you feel about the academic workload?,There are too many assignments and deadlines to manage.,2
+RESP100,Student,How effective is communication in the institution?,Important announcements are shared clearly and on time.,5
+RESP101,Staff,How effective is communication in the institution?,Important announcements are shared clearly and on time.,5
+RESP102,Parent,How effective is communication in the institution?,Important announcements are shared clearly and on time.,5
+RESP103,Student,How would you describe the support provided?,The staff are friendly and help students whenever needed.,5
+RESP104,Staff,How would you describe the support provided?,The staff are friendly and help students whenever needed.,5
+RESP105,Parent,How would you describe the support provided?,The staff are friendly and help students whenever needed.,5
+RESP106,Student,What do you think about the timetable and scheduling?,The class timetable is convenient and well organised.,4
+RESP107,Staff,What do you think about the timetable and scheduling?,The class timetable is convenient and well organised.,4
+RESP108,Parent,What do you think about the timetable and scheduling?,The class timetable is convenient and well organised.,4
+RESP109,Student,How would you rate the teaching and learning experience?,Some lectures are difficult to understand because they move too fast.,2
+RESP110,Staff,How would you rate the teaching and learning experience?,Some lectures are difficult to understand because they move too fast.,2
+RESP111,Parent,How would you rate the teaching and learning experience?,Some lectures are difficult to understand because they move too fast.,2
+RESP112,Student,What is your opinion about the institution's facilities?,The computer laboratories need better systems and internet facilities.,2
+RESP113,Staff,What is your opinion about the institution's facilities?,The computer laboratories need better systems and internet facilities.,2
+RESP114,Parent,What is your opinion about the institution's facilities?,The computer laboratories need better systems and internet facilities.,2
+RESP115,Student,How do you feel about the academic workload?,The workload is reasonable and gives enough time to study.,4
+RESP116,Staff,How do you feel about the academic workload?,The workload is reasonable and gives enough time to study.,4
+RESP117,Parent,How do you feel about the academic workload?,The workload is reasonable and gives enough time to study.,4
+RESP118,Student,How effective is communication in the institution?,Information about events and examinations is often delayed.,2
+RESP119,Staff,How effective is communication in the institution?,Information about events and examinations is often delayed.,2
+RESP120,Parent,How effective is communication in the institution?,Information about events and examinations is often delayed.,2
+RESP121,Student,How would you describe the support provided?,More career guidance and placement training would be helpful.,3
+RESP122,Staff,How would you describe the support provided?,More career guidance and placement training would be helpful.,3
+RESP123,Parent,How would you describe the support provided?,More career guidance and placement training would be helpful.,3
+RESP124,Student,What do you think about the timetable and scheduling?,Frequent timetable changes make it difficult to plan our day.,2
+RESP125,Staff,What do you think about the timetable and scheduling?,Frequent timetable changes make it difficult to plan our day.,2
+RESP126,Parent,What do you think about the timetable and scheduling?,Frequent timetable changes make it difficult to plan our day.,2
+RESP127,Student,How would you rate the teaching and learning experience?,The teaching methods are interactive and make learning interesting.,4
+RESP128,Staff,How would you rate the teaching and learning experience?,The teaching methods are interactive and make learning interesting.,4
+RESP129,Parent,How would you rate the teaching and learning experience?,The teaching methods are interactive and make learning interesting.,4
+RESP130,Student,What is your opinion about the institution's facilities?,The library has useful books and a peaceful study environment.,5
+RESP131,Staff,What is your opinion about the institution's facilities?,The library has useful books and a peaceful study environment.,5
+RESP132,Parent,What is your opinion about the institution's facilities?,The library has useful books and a peaceful study environment.,5
+RESP133,Student,How do you feel about the academic workload?,Multiple examinations and assignments create unnecessary stress.,1
+RESP134,Staff,How do you feel about the academic workload?,Multiple examinations and assignments create unnecessary stress.,1
+RESP135,Parent,How do you feel about the academic workload?,Multiple examinations and assignments create unnecessary stress.,1
+RESP136,Student,How effective is communication in the institution?,The management should improve communication with students.,2
+RESP137,Staff,How effective is communication in the institution?,The management should improve communication with students.,2
+RESP138,Parent,How effective is communication in the institution?,The management should improve communication with students.,2
+RESP139,Student,How would you describe the support provided?,The counselling and mentoring facilities are useful.,4
+RESP140,Staff,How would you describe the support provided?,The counselling and mentoring facilities are useful.,4
+RESP141,Parent,How would you describe the support provided?,The counselling and mentoring facilities are useful.,4
+RESP142,Student,What do you think about the timetable and scheduling?,Examination dates should be announced well in advance.,3
+RESP143,Staff,What do you think about the timetable and scheduling?,Examination dates should be announced well in advance.,3
+RESP144,Parent,What do you think about the timetable and scheduling?,Examination dates should be announced well in advance.,3
+RESP145,Student,How would you rate the teaching and learning experience?,More practical demonstrations and real-world examples are needed.,3
+RESP146,Staff,How would you rate the teaching and learning experience?,More practical demonstrations and real-world examples are needed.,3
+RESP147,Parent,How would you rate the teaching and learning experience?,More practical demonstrations and real-world examples are needed.,3
+RESP148,Student,What is your opinion about the institution's facilities?,The campus needs better drinking water and washroom facilities.,2
+RESP149,Staff,What is your opinion about the institution's facilities?,The campus needs better drinking water and washroom facilities.,2
+RESP150,Parent,What is your opinion about the institution's facilities?,The campus needs better drinking water and washroom facilities.,2
+RESP151,Student,How do you feel about the academic workload?,More time should be provided for completing project work.,3
+RESP152,Staff,How do you feel about the academic workload?,More time should be provided for completing project work.,3
+RESP153,Parent,How do you feel about the academic workload?,More time should be provided for completing project work.,3
+RESP154,Student,How effective is communication in the institution?,Teachers communicate effectively with parents and students.,4
+RESP155,Staff,How effective is communication in the institution?,Teachers communicate effectively with parents and students.,4
+RESP156,Parent,How effective is communication in the institution?,Teachers communicate effectively with parents and students.,4
+RESP157,Student,How would you describe the support provided?,Students need more support when facing academic difficulties.,2
+RESP158,Staff,How would you describe the support provided?,Students need more support when facing academic difficulties.,2
+RESP159,Parent,How would you describe the support provided?,Students need more support when facing academic difficulties.,2
+RESP160,Student,What do you think about the timetable and scheduling?,There should be more breaks between long lecture sessions.,2
+RESP161,Staff,What do you think about the timetable and scheduling?,There should be more breaks between long lecture sessions.,2
+RESP162,Parent,What do you think about the timetable and scheduling?,There should be more breaks between long lecture sessions.,2
+RESP163,Student,How would you rate the teaching and learning experience?,The faculty are knowledgeable and always clarify our doubts.,5
+RESP164,Staff,How would you rate the teaching and learning experience?,The faculty are knowledgeable and always clarify our doubts.,5
+RESP165,Parent,How would you rate the teaching and learning experience?,The faculty are knowledgeable and always clarify our doubts.,5
+RESP166,Student,What is your opinion about the institution's facilities?,The laboratory equipment should be upgraded regularly.,3
+RESP167,Staff,What is your opinion about the institution's facilities?,The laboratory equipment should be upgraded regularly.,3
+RESP168,Parent,What is your opinion about the institution's facilities?,The laboratory equipment should be upgraded regularly.,3
+RESP169,Student,How do you feel about the academic workload?,The academic schedule is manageable most of the time.,4
+RESP170,Staff,How do you feel about the academic workload?,The academic schedule is manageable most of the time.,4
+RESP171,Parent,How do you feel about the academic workload?,The academic schedule is manageable most of the time.,4
+RESP172,Student,How effective is communication in the institution?,We need a common platform for all important announcements.,3
+RESP173,Staff,How effective is communication in the institution?,We need a common platform for all important announcements.,3
+RESP174,Parent,How effective is communication in the institution?,We need a common platform for all important announcements.,3
+RESP175,Student,How would you describe the support provided?,The institution provides good opportunities for skill development.,5
+RESP176,Staff,How would you describe the support provided?,The institution provides good opportunities for skill development.,5
+RESP177,Parent,How would you describe the support provided?,The institution provides good opportunities for skill development.,5
+RESP178,Student,What do you think about the timetable and scheduling?,The event schedule sometimes conflicts with regular classes.,4
+RESP179,Staff,What do you think about the timetable and scheduling?,The event schedule sometimes conflicts with regular classes.,4
+RESP180,Parent,What do you think about the timetable and scheduling?,The event schedule sometimes conflicts with regular classes.,4

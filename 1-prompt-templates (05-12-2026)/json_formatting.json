@@ -1,0 +1,352 @@
+[
+  {
+    "response_id": "RESP-001",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with the cafeteria food options?",
+    "answer": "There are a few good meals, though I wish there were more healthy vegetarian choices.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-002",
+    "respondent_group": "Parent",
+    "question": "How effective is communication from teachers regarding student progress?",
+    "answer": "Teachers send regular updates through the portal and respond quickly to emails.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-003",
+    "respondent_group": "Staff",
+    "question": "Do you feel you have adequate classroom supplies and technology?",
+    "answer": "Projectors frequently malfunction and it takes weeks for IT to replace cables.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-004",
+    "respondent_group": "Student",
+    "question": "How would you rate the availability of library study spaces?",
+    "answer": "The library is quiet and has plenty of outlets, especially during exam weeks.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-005",
+    "respondent_group": "Parent",
+    "question": "How safe do you feel the campus drop-off and pick-up zones are?",
+    "answer": "Traffic gets very congested at 3 PM and there are not enough crossing guards.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-006",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with professional development opportunities?",
+    "answer": "The workshops offered this semester were relevant and easy to apply in class.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-007",
+    "respondent_group": "Student",
+    "question": "Are extracurricular clubs and sports programs accessible to you?",
+    "answer": "There is a great variety of clubs, and joining the robotics team was very easy.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-008",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the school bus transportation schedule?",
+    "answer": "The morning bus is consistently 15 minutes late without any app notifications.",
+    "satisfaction": 1
+  },
+  {
+    "response_id": "RESP-009",
+    "respondent_group": "Staff",
+    "question": "How manageable is your current administrative workload?",
+    "answer": "Documentation requirements have increased significantly, leaving less time for lesson planning.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-010",
+    "respondent_group": "Student",
+    "question": "How helpful are academic advisors when selecting courses?",
+    "answer": "My advisor helped me map out all my prerequisites clearly for graduation.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-011",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the after-school care program?",
+    "answer": "The staff is attentive and my child always finishes homework before pick-up.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-012",
+    "respondent_group": "Staff",
+    "question": "How would you rate internal communication from school leadership?",
+    "answer": "Weekly newsletters are informative, though major policy changes feel rushed.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-013",
+    "respondent_group": "Student",
+    "question": "How reliable is the campus Wi-Fi network?",
+    "answer": "Wi-Fi drops constantly in the science wing whenever multiple classes are online.",
+    "satisfaction": 1
+  },
+  {
+    "response_id": "RESP-014",
+    "respondent_group": "Parent",
+    "question": "Do you feel the curriculum adequately challenges your child?",
+    "answer": "The honors math and science courses are rigorous and keep my child engaged.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-015",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with the cleanliness and maintenance of facilities?",
+    "answer": "Custodial staff does a wonderful job keeping hallways and restrooms clean.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-016",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with mental health and counseling services?",
+    "answer": "Counselors are kind, but it takes two weeks to get an appointment.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-017",
+    "respondent_group": "Parent",
+    "question": "How easy is it to navigate the online parent portal?",
+    "answer": "Finding grades and attendance records is straightforward once you set up the login.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-018",
+    "respondent_group": "Staff",
+    "question": "How supported do you feel when handling classroom behavioral issues?",
+    "answer": "Administration backs up teachers consistently and follows through on interventions.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-019",
+    "respondent_group": "Student",
+    "question": "How would you rate the quality of laboratory equipment in science classes?",
+    "answer": "Most microscopes and lab kits are modern and well-maintained.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-020",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the transparency of school fee structures?",
+    "answer": "Extra fees for field trips and lab materials were not clearly listed at enrollment.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-021",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with the staff breakroom and lounge amenities?",
+    "answer": "The lounge is small and could use another refrigerator and microwave.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-022",
+    "respondent_group": "Student",
+    "question": "How fair and clear are the grading rubrics used in your classes?",
+    "answer": "Most teachers provide detailed rubrics before assignments are due so expectations are clear.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-023",
+    "respondent_group": "Parent",
+    "question": "How well does the school foster an inclusive environment for all families?",
+    "answer": "Cultural events and translated newsletters make everyone feel welcome.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-024",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with campus parking availability?",
+    "answer": "Staff parking spaces are frequently taken by visitors with no enforcement.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-025",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with the gymnasium and athletic facilities?",
+    "answer": "The locker rooms are outdated and the air conditioning rarely works during games.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-026",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with parent-teacher conference scheduling?",
+    "answer": "Offering both virtual and in-person slots made attending very convenient.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-027",
+    "respondent_group": "Staff",
+    "question": "How effective is the onboarding process for new hires?",
+    "answer": "Mentorship pairing helped me settle into school routines smoothly.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-028",
+    "respondent_group": "Student",
+    "question": "How useful are the career readiness and college prep workshops?",
+    "answer": "The resume review and mock interview sessions gave me a lot of confidence.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-029",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the school's bullying prevention policies?",
+    "answer": "Concerns we raised were addressed slowly and lacked clear follow-up.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-030",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with the temperature control in your workspace?",
+    "answer": "My classroom is freezing in the morning and overly warm by the afternoon.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-031",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with the cafeteria food options?",
+    "answer": "Lunch lines move too slowly, leaving only ten minutes to eat.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-032",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the arts and music programs?",
+    "answer": "The band and theater productions are outstanding and well-supported.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-033",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with collaboration time among department peers?",
+    "answer": "Weekly department meetings give us solid time to align our lesson plans.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-034",
+    "respondent_group": "Student",
+    "question": "How accessible are teachers for extra help outside of class hours?",
+    "answer": "Teachers are always willing to stay during office hours to explain tough concepts.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-035",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the homework workload assigned to your child?",
+    "answer": "The amount of homework is balanced and rarely interferes with family time.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-036",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with the IT helpdesk response time?",
+    "answer": "Tickets submitted online are usually resolved within the same school day.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-037",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with the condition of school textbooks and digital resources?",
+    "answer": "Online textbook codes work fine, though physical copies are worn out.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-038",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with campus security measures?",
+    "answer": "Visitor check-in procedures at the front desk feel thorough and reassuring.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-039",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with recognition for staff achievements?",
+    "answer": "Hard work often goes unnoticed unless you volunteer for extra committees.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-040",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with the variety of elective courses?",
+    "answer": "I wish there were more coding, graphic design, and digital media electives.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-041",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the special education support services?",
+    "answer": "The IEP team is compassionate, organized, and truly advocates for my child.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-042",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with substitute teacher coverage when you are absent?",
+    "answer": "There is a severe shortage of subs, so teachers frequently lose prep periods to cover classes.",
+    "satisfaction": 1
+  },
+  {
+    "response_id": "RESP-043",
+    "respondent_group": "Student",
+    "question": "How clean and well-stocked are the student restrooms?",
+    "answer": "Soap dispensers are often empty by midday and locks on several stalls are broken.",
+    "satisfaction": 1
+  },
+  {
+    "response_id": "RESP-044",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with opportunities to volunteer at school events?",
+    "answer": "The PTA makes it easy to sign up for chaperoning and fundraising activities.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-045",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with emergency drill preparedness?",
+    "answer": "Safety protocols are practiced regularly and instructions are crystal clear.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-046",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with student government representation?",
+    "answer": "Student council organizes fun spirit weeks, though they have little say in school rules.",
+    "satisfaction": 3
+  },
+  {
+    "response_id": "RESP-047",
+    "respondent_group": "Parent",
+    "question": "How satisfied are you with the cafeteria food options?",
+    "answer": "Portion sizes are small for older students and prices went up this year.",
+    "satisfaction": 2
+  },
+  {
+    "response_id": "RESP-048",
+    "respondent_group": "Staff",
+    "question": "How satisfied are you with the classroom furniture and ergonomic setup?",
+    "answer": "New adjustable desks and chairs have made a noticeable difference in comfort.",
+    "satisfaction": 5
+  },
+  {
+    "response_id": "RESP-049",
+    "respondent_group": "Student",
+    "question": "How satisfied are you with outdoor seating and common areas?",
+    "answer": "Adding shaded picnic tables in the courtyard made lunch breaks much nicer.",
+    "satisfaction": 4
+  },
+  {
+    "response_id": "RESP-050",
+    "respondent_group": "Parent",
+    "question": "Overall, how satisfied are you with the quality of education at this school?",
+    "answer": "Dedicated teachers and a supportive community make this a great environment for learning.",
+    "satisfaction": 5
+  }
+]
